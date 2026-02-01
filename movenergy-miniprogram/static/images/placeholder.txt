@@ -1,0 +1,12 @@
+# 图片资源目录
+
+请将以下图片放入此目录：
+
+1. logo.png - App Logo (建议尺寸: 200x200)
+2. default-avatar.png - 默认头像 (建议尺寸: 100x100)
+3. station1.png - 电站图片1 (建议尺寸: 400x300)
+4. station2.png - 电站图片2 (建议尺寸: 400x300)
+5. marker.png - 地图标记 (建议尺寸: 40x40)
+6. wechat.png - 微信图标 (建议尺寸: 48x48)
+
+所有图片建议使用 PNG 或 SVG 格式。

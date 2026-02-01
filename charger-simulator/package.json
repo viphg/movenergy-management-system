@@ -1,0 +1,19 @@
+{
+  "name": "charger-simulator",
+  "version": "1.0.0",
+  "description": "Charging station simulator for IoT charging management system",
+  "main": "simulator.js",
+  "scripts": {
+    "start": "node simulator.js",
+    "dev": "nodemon simulator.js"
+  },
+  "keywords": ["iot", "charging", "simulator", "socket.io"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "socket.io-client": "^4.7.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

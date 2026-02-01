@@ -1,0 +1,208 @@
+{
+  "pages": [
+    {
+      "path": "pages/auth/login",
+      "style": {
+        "navigationBarTitleText": "登录"
+      }
+    },
+    {
+      "path": "pages/tabBar/home/index",
+      "style": {
+        "navigationBarTitleText": "动电能源",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/tabBar/map/index",
+      "style": {
+        "navigationBarTitleText": "地图找桩",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/tabBar/orders/index",
+      "style": {
+        "navigationBarTitleText": "订单",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/tabBar/profile/index",
+      "style": {
+        "navigationBarTitleText": "我的",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/charging/scan",
+      "style": {
+        "navigationBarTitleText": "扫码充电"
+      }
+    },
+    {
+      "path": "pages/charging/process",
+      "style": {
+        "navigationBarTitleText": "充电中",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/charging/complete",
+      "style": {
+        "navigationBarTitleText": "充电完成"
+      }
+    },
+    {
+      "path": "pages/orders/detail",
+      "style": {
+        "navigationBarTitleText": "订单详情"
+      }
+    },
+    {
+      "path": "pages/vehicle/list",
+      "style": {
+        "navigationBarTitleText": "我的车辆"
+      }
+    },
+    {
+      "path": "pages/vehicle/add",
+      "style": {
+        "navigationBarTitleText": "添加车辆"
+      }
+    },
+    {
+      "path": "pages/profile/wallet",
+      "style": {
+        "navigationBarTitleText": "我的钱包"
+      }
+    },
+    {
+      "path": "pages/profile/recharge",
+      "style": {
+        "navigationBarTitleText": "充值"
+      }
+    },
+    {
+      "path": "pages/profile/settings",
+      "style": {
+        "navigationBarTitleText": "设置"
+      }
+    },
+    {
+      "path": "pages/station/detail",
+      "style": {
+        "navigationBarTitleText": "电站详情"
+      }
+    },
+    {
+      "path": "pages/station/reserve",
+      "style": {
+        "navigationBarTitleText": "预约充电"
+      }
+    },
+    {
+      "path": "pages/admin/user-management/index",
+      "style": {
+        "navigationBarTitleText": "用户管理",
+        "navigationBarBackgroundColor": "#1e293b"
+      }
+    },
+    {
+      "path": "pages/admin/user-detail",
+      "style": {
+        "navigationBarTitleText": "用户详情",
+        "navigationBarBackgroundColor": "#1e293b"
+      }
+    },
+    {
+      "path": "pages/profile/notifications",
+      "style": {
+        "navigationBarTitleText": "消息中心"
+      }
+    },
+    {
+      "path": "pages/profile/coupons",
+      "style": {
+        "navigationBarTitleText": "我的优惠券"
+      }
+    },
+    {
+      "path": "pages/profile/invoices",
+      "style": {
+        "navigationBarTitleText": "电子发票"
+      }
+    },
+    {
+      "path": "pages/orders/history",
+      "style": {
+        "navigationBarTitleText": "充电记录"
+      }
+    },
+    {
+      "path": "pages/profile/favorites",
+      "style": {
+        "navigationBarTitleText": "我的收藏"
+      }
+    },
+    {
+      "path": "pages/profile/transaction-history",
+      "style": {
+        "navigationBarTitleText": "交易记录"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "动电能源",
+    "navigationBarBackgroundColor": "#ffffff",
+    "backgroundColor": "#f8fafc",
+    "backgroundTextStyle": "dark",
+    "app-plus": {
+      "background": "#efeff4"
+    }
+  },
+  "tabBar": {
+    "color": "#94a3b8",
+    "selectedColor": "#2563eb",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "midButton": {
+      "width": "56px",
+      "height": "56px",
+      "text": "扫码",
+      "iconPath": "static/icons/scan.png",
+      "iconWidth": "28px"
+    },
+    "list": [
+      {
+        "pagePath": "pages/tabBar/home/index",
+        "text": "首页",
+        "iconPath": "static/icons/home.png",
+        "selectedIconPath": "static/icons/home-active.png"
+      },
+      {
+        "pagePath": "pages/tabBar/map/index",
+        "text": "地图",
+        "iconPath": "static/icons/map.png",
+        "selectedIconPath": "static/icons/map-active.png"
+      },
+      {
+        "pagePath": "pages/tabBar/orders/index",
+        "text": "订单",
+        "iconPath": "static/icons/order.png",
+        "selectedIconPath": "static/icons/order-active.png"
+      },
+      {
+        "pagePath": "pages/tabBar/profile/index",
+        "text": "我的",
+        "iconPath": "static/icons/profile.png",
+        "selectedIconPath": "static/icons/profile-active.png"
+      }
+    ]
+  },
+  "easycom": {
+    "autoscan": true,
+    "custom": {}
+  }
+}

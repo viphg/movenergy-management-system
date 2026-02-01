@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@layer components {
+  .energy-card {
+    @apply bg-white rounded-2xl shadow-sm border border-gray-100 p-6 hover:shadow-lg transition-all duration-300;
+  }
+  
+  .energy-button {
+    @apply px-6 py-3 rounded-xl font-medium transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2;
+  }
+  
+  .energy-button-primary {
+    @apply energy-button bg-primary-600 text-white hover:bg-primary-700 focus:ring-primary-500;
+  }
+  
+  .energy-button-secondary {
+    @apply energy-button bg-gray-100 text-gray-700 hover:bg-gray-200 focus:ring-gray-500;
+  }
+  
+  .energy-status {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-medium;
+  }
+  
+  .status-available {
+    @apply energy-status bg-green-100 text-green-800;
+  }
+  
+  .status-charging {
+    @apply energy-status bg-yellow-100 text-yellow-800;
+  }
+  
+  .status-offline {
+    @apply energy-status bg-red-100 text-red-800;
+  }
+  
+  .gradient-energy {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  }
+  
+  .gradient-charging {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  }
+}

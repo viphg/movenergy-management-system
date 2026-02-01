@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "动电能源",
+    "slug": "movenergy-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.movenergy.mobile"
+    },
+    "android": {
+      "package": "com.movenergy.mobile"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "charging-station-backend",
+  "version": "1.0.0",
+  "description": "Charging station management system backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "init-db": "node scripts/init-database.js"
+  },
+  "keywords": [
+    "charging",
+    "station",
+    "iot",
+    "management"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.1.5",
+    "nodemon": "^3.1.11",
+    "qrcode": "^1.5.4",
+    "socket.io": "^4.8.3"
+  }
+}

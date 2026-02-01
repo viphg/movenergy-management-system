@@ -1,0 +1,79 @@
+version: '3.8'
+
+services:
+  # MongoDB数据库
+  mongodb:
+    image: mongo:5.0
+    container_name: movenergy-mongodb
+    restart: always
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodb_data:/data/db
+    environment:
+      - MONGO_INITDB_ROOT_USERNAME=admin
+      - MONGO_INITDB_ROOT_PASSWORD=password
+    networks:
+      - movenergy-network
+
+  # 后端API服务
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: movenergy-backend
+    restart: always
+    ports:
+      - "5000:5000"
+    depends_on:
+      - mongodb
+    environment:
+      - NODE_ENV=production
+      - MONGODB_URI=mongodb://admin:password@mongodb:27017/movenergy?authSource=admin
+      - JWT_SECRET=your_production_jwt_secret_key_here
+      - PORT=5000
+    networks:
+      - movenergy-network
+    command: >
+      sh -c "
+        npm install &&
+        node scripts/init-database.js &&
+        node server.js
+      "
+
+  # 前端服务
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: movenergy-frontend
+    restart: always
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+    environment:
+      - REACT_APP_API_URL=http://localhost:5000
+    networks:
+      - movenergy-network
+
+  # 充电桩模拟器服务
+  simulator:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: movenergy-simulator
+    restart: always
+    depends_on:
+      - backend
+    working_dir: /app/charger-simulator
+    command: node simulator.js
+    networks:
+      - movenergy-network
+
+volumes:
+  mongodb_data:
+
+networks:
+  movenergy-network:
+    driver: bridge
